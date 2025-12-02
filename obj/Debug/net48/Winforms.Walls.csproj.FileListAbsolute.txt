@@ -1,0 +1,107 @@
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\bin\Debug\net48\Winforms.Walls.dll
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\bin\Debug\net48\Winforms.Walls.pdb
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\bin\Debug\net48\AdWindows.dll
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\bin\Debug\net48\RevitAPI.dll
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\bin\Debug\net48\RevitAPIUI.dll
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\bin\Debug\net48\UIFramework.dll
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net48\Winforms.Walls.csproj.AssemblyReference.cache
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net48\Winforms.Walls.GeneratedMSBuildEditorConfig.editorconfig
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net48\Winforms.Walls.AssemblyInfoInputs.cache
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net48\Winforms.Walls.AssemblyInfo.cs
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net48\Winforms.Walls.csproj.CoreCompileInputs.cache
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net48\Winforms.6FA26712.Up2Date
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net48\Winforms.Walls.dll
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net48\Winforms.Walls.pdb
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net48\Winforms.Walls.Controls.WHeaderControl.resources
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net48\Winforms.Walls.MainForm.resources
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net48\Winforms.Walls.Properties.Resources.resources
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net48\Winforms.Walls.csproj.GenerateResource.cache
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\bin\Debug\net48\AGSUtily.Revit.dll
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\bin\Debug\net48\AGSUtily.Revit.pdb
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\Winforms.Walls.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\Winforms.Walls.pdb
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\AdWindows.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\RevitAPI.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\RevitAPIUI.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\UIFramework.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\AGSUtily.Revit.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\AGSUtily.Revit.pdb
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.csproj.AssemblyReference.cache
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.Controls.WHeaderControl.resources
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.MainForm.resources
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.Properties.Resources.resources
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.csproj.GenerateResource.cache
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.AssemblyInfoInputs.cache
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.AssemblyInfo.cs
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.csproj.CoreCompileInputs.cache
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.6FA26712.Up2Date
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.pdb
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\Winforms.Walls.dll.config
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Data.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Data.Desktop.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Drawing.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Office.v23.2.Core.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Pdf.v23.2.Core.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Pdf.v23.2.Drawing.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.PivotGrid.v23.2.Core.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Printing.v23.2.Core.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.RichEdit.v23.2.Core.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.RichEdit.v23.2.Export.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Sparkline.v23.2.Core.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Utils.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraNavBar.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraWizard.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraGrid.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraBars.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraEditors.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraLayout.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraPivotGrid.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraPrinting.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraTreeList.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraVerticalGrid.v23.2.dll
+E:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.DXForms.resources
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\Winforms.Walls.dll.config
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\Winforms.Walls.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\Winforms.Walls.pdb
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Data.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Data.Desktop.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Drawing.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Office.v23.2.Core.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Pdf.v23.2.Core.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Pdf.v23.2.Drawing.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.PivotGrid.v23.2.Core.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Printing.v23.2.Core.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.RichEdit.v23.2.Core.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.RichEdit.v23.2.Export.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Sparkline.v23.2.Core.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.Utils.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraNavBar.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraWizard.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraGrid.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraBars.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraEditors.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraLayout.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraPivotGrid.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraPrinting.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraTreeList.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\DevExpress.XtraVerticalGrid.v23.2.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\AdWindows.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\RevitAPI.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\RevitAPIUI.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\UIFramework.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\AGSUtily.Revit.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\bin\Debug\net48\AGSUtily.Revit.pdb
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.csproj.AssemblyReference.cache
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.Controls.WHeaderControl.resources
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.MainForm.resources
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.Properties.Resources.resources
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.csproj.GenerateResource.cache
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.GeneratedMSBuildEditorConfig.editorconfig
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.AssemblyInfoInputs.cache
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.AssemblyInfo.cs
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.csproj.CoreCompileInputs.cache
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.6FA26712.Up2Date
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.dll
+D:\C-sharp Projects\UIFramwWorks\Winforms.Walls\obj\Debug\net48\Winforms.Walls.pdb

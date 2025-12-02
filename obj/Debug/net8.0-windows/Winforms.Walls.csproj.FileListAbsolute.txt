@@ -1,0 +1,12 @@
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\bin\Debug\net8.0-windows\Winforms.Walls.deps.json
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\bin\Debug\net8.0-windows\Winforms.Walls.dll
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\bin\Debug\net8.0-windows\Winforms.Walls.pdb
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net8.0-windows\Winforms.Walls.csproj.AssemblyReference.cache
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net8.0-windows\Winforms.Walls.GeneratedMSBuildEditorConfig.editorconfig
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net8.0-windows\Winforms.Walls.AssemblyInfoInputs.cache
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net8.0-windows\Winforms.Walls.AssemblyInfo.cs
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net8.0-windows\Winforms.Walls.csproj.CoreCompileInputs.cache
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net8.0-windows\Winforms.Walls.dll
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net8.0-windows\refint\Winforms.Walls.dll
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net8.0-windows\Winforms.Walls.pdb
+E:\Series\LEarnSeries\Peace of Cake C#\Level C\Level c - Projects\UIFramwWorks-WinForms-WPF\Winforms.Walls\obj\Debug\net8.0-windows\ref\Winforms.Walls.dll

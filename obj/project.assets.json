@@ -1,0 +1,887 @@
+{
+  "version": 3,
+  "targets": {
+    ".NETFramework,Version=v4.8": {
+      "DevExpress.Data/23.2.3": {
+        "type": "package",
+        "compile": {
+          "lib/net452/DevExpress.Data.v23.2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.Data.v23.2.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Data.Desktop/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.Data.Desktop.v23.2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.Data.Desktop.v23.2.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Drawing/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.Drawing.v23.2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.Drawing.v23.2.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Office.Core/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.Pdf.Core": "[23.2.3]",
+          "DevExpress.Printing.Core": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.Office.v23.2.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.Office.v23.2.Core.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Pdf.Core/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.Pdf.v23.2.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.Pdf.v23.2.Core.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Pdf.Drawing/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.Pdf.Core": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.Pdf.v23.2.Drawing.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.Pdf.v23.2.Drawing.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.PivotGrid.Core/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.Printing.Core": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.PivotGrid.v23.2.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.PivotGrid.v23.2.Core.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Printing.Core/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.Pdf.Core": "[23.2.3]",
+          "DevExpress.Pdf.Drawing": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.Printing.v23.2.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.Printing.v23.2.Core.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.RichEdit.Core/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.Office.Core": "[23.2.3]",
+          "DevExpress.Pdf.Core": "[23.2.3]",
+          "DevExpress.Printing.Core": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.RichEdit.v23.2.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.RichEdit.v23.2.Core.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.RichEdit.Export/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.Office.Core": "[23.2.3]",
+          "DevExpress.Printing.Core": "[23.2.3]",
+          "DevExpress.RichEdit.Core": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.RichEdit.v23.2.Export.dll": {}
+        },
+        "runtime": {
+          "lib/net452/DevExpress.RichEdit.v23.2.Export.dll": {}
+        }
+      },
+      "DevExpress.Sparkline.Core/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.Sparkline.v23.2.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.Sparkline.v23.2.Core.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Utils/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Data.Desktop": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.Printing.Core": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.Utils.v23.2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.Utils.v23.2.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Win/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Data.Desktop": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.RichEdit.Export": "[23.2.3]",
+          "DevExpress.Utils": "[23.2.3]",
+          "DevExpress.Win.Grid": "[23.2.3]",
+          "DevExpress.Win.Navigation": "[23.2.3]",
+          "DevExpress.Win.PivotGrid": "[23.2.3]",
+          "DevExpress.Win.Printing": "[23.2.3]",
+          "DevExpress.Win.TreeList": "[23.2.3]",
+          "DevExpress.Win.VerticalGrid": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.XtraNavBar.v23.2.dll": {
+            "related": ".xml"
+          },
+          "lib/net452/DevExpress.XtraWizard.v23.2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.XtraNavBar.v23.2.dll": {
+            "related": ".xml"
+          },
+          "lib/net452/DevExpress.XtraWizard.v23.2.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Win.Grid/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Data.Desktop": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.Printing.Core": "[23.2.3]",
+          "DevExpress.Utils": "[23.2.3]",
+          "DevExpress.Win.Navigation": "[23.2.3]",
+          "DevExpress.Win.Printing": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.XtraGrid.v23.2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.XtraGrid.v23.2.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Win.Navigation/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Data.Desktop": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.Printing.Core": "[23.2.3]",
+          "DevExpress.Sparkline.Core": "[23.2.3]",
+          "DevExpress.Utils": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.XtraBars.v23.2.dll": {
+            "related": ".xml"
+          },
+          "lib/net452/DevExpress.XtraEditors.v23.2.dll": {
+            "related": ".xml"
+          },
+          "lib/net452/DevExpress.XtraLayout.v23.2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.XtraBars.v23.2.dll": {
+            "related": ".xml"
+          },
+          "lib/net452/DevExpress.XtraEditors.v23.2.dll": {
+            "related": ".xml"
+          },
+          "lib/net452/DevExpress.XtraLayout.v23.2.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Win.PivotGrid/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Data.Desktop": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.PivotGrid.Core": "[23.2.3]",
+          "DevExpress.Printing.Core": "[23.2.3]",
+          "DevExpress.Utils": "[23.2.3]",
+          "DevExpress.Win.Navigation": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.XtraPivotGrid.v23.2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.XtraPivotGrid.v23.2.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Win.Printing/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Data.Desktop": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.Printing.Core": "[23.2.3]",
+          "DevExpress.RichEdit.Core": "[23.2.3]",
+          "DevExpress.Utils": "[23.2.3]",
+          "DevExpress.Win.Navigation": "[23.2.3]",
+          "DevExpress.Win.TreeList": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.XtraPrinting.v23.2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.XtraPrinting.v23.2.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Win.TreeList/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Data.Desktop": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.Printing.Core": "[23.2.3]",
+          "DevExpress.Utils": "[23.2.3]",
+          "DevExpress.Win.Navigation": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.XtraTreeList.v23.2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.XtraTreeList.v23.2.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DevExpress.Win.VerticalGrid/23.2.3": {
+        "type": "package",
+        "dependencies": {
+          "DevExpress.Data": "[23.2.3]",
+          "DevExpress.Data.Desktop": "[23.2.3]",
+          "DevExpress.Drawing": "[23.2.3]",
+          "DevExpress.Printing.Core": "[23.2.3]",
+          "DevExpress.Utils": "[23.2.3]",
+          "DevExpress.Win.Navigation": "[23.2.3]",
+          "DevExpress.Win.Printing": "[23.2.3]"
+        },
+        "compile": {
+          "lib/net452/DevExpress.XtraVerticalGrid.v23.2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net452/DevExpress.XtraVerticalGrid.v23.2.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Revit_All_Main_Versions_API_x64/2024.2.0": {
+        "type": "package",
+        "compile": {
+          "lib/net48/AdWindows.dll": {},
+          "lib/net48/RevitAPI.dll": {
+            "related": ".xml"
+          },
+          "lib/net48/RevitAPIUI.dll": {
+            "related": ".xml"
+          },
+          "lib/net48/UIFramework.dll": {}
+        },
+        "runtime": {
+          "lib/net48/AdWindows.dll": {},
+          "lib/net48/RevitAPI.dll": {
+            "related": ".xml"
+          },
+          "lib/net48/RevitAPIUI.dll": {
+            "related": ".xml"
+          },
+          "lib/net48/UIFramework.dll": {}
+        }
+      },
+      "AGSUtily.Revit/1.0.0": {
+        "type": "project",
+        "framework": ".NETFramework,Version=v4.8",
+        "dependencies": {
+          "Revit_All_Main_Versions_API_x64": "2024.2.0"
+        },
+        "compile": {
+          "bin/placeholder/AGSUtily.Revit.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/AGSUtily.Revit.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DevExpress.Data/23.2.3": {
+      "sha512": "iwHc6m7sTI+/FLoudvhXerndtGCOr586Bi4hI68/cmJ9/hU4zRZXI7fSOVOBxYeQsMOi+Iw1aN83x3Cyp+j7YA==",
+      "type": "package",
+      "path": "devexpress.data/23.2.3",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "analyzers/dotnet/cs/DevExpress.Generator.dll",
+        "devexpress.data.23.2.3.nupkg.sha512",
+        "devexpress.data.nuspec",
+        "lib/net452/DevExpress.Data.v23.2.dll",
+        "lib/net452/DevExpress.Data.v23.2.xml",
+        "lib/net6.0/DevExpress.Data.v23.2.dll",
+        "lib/net6.0/DevExpress.Data.v23.2.xml",
+        "tools/VisualStudioToolsManifest.xml"
+      ]
+    },
+    "DevExpress.Data.Desktop/23.2.3": {
+      "sha512": "qsvRTQZsWEu/t3/eaOGi6DCvSXjbdxBaUHGxcMcjgTiUL+m28I82vnHFTol1JCkmKbxHM5mEdqHst5J8t4iJeQ==",
+      "type": "package",
+      "path": "devexpress.data.desktop/23.2.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "build/netcoreapp3.0/DevExpress.Data.Desktop.props",
+        "devexpress.data.desktop.23.2.3.nupkg.sha512",
+        "devexpress.data.desktop.nuspec",
+        "lib/net452/DevExpress.Data.Desktop.v23.2.dll",
+        "lib/net452/DevExpress.Data.Desktop.v23.2.xml",
+        "lib/net6.0-windows/DevExpress.Data.Desktop.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.Data.Desktop.v23.2.xml"
+      ]
+    },
+    "DevExpress.Drawing/23.2.3": {
+      "sha512": "YsbxvvkJG4S/d9EAPNLlY8pxWH+oKyPSXUpdTjIH+ObWMQKAvOXJttSfQzk6ciwI9+cFLlR0MsygJsSZJ4suug==",
+      "type": "package",
+      "path": "devexpress.drawing/23.2.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.drawing.23.2.3.nupkg.sha512",
+        "devexpress.drawing.nuspec",
+        "lib/net452/DevExpress.Drawing.v23.2.dll",
+        "lib/net452/DevExpress.Drawing.v23.2.xml",
+        "lib/net6.0/DevExpress.Drawing.v23.2.dll",
+        "lib/net6.0/DevExpress.Drawing.v23.2.xml"
+      ]
+    },
+    "DevExpress.Office.Core/23.2.3": {
+      "sha512": "SaQdt84uAWdD5IQuL8F8gPI5q4b711vLqWLEof1bf5lNbbRlaGiTzXIoQw/EtPX3qQYC0e+ItKoZa+nTVhZ/Mw==",
+      "type": "package",
+      "path": "devexpress.office.core/23.2.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.office.core.23.2.3.nupkg.sha512",
+        "devexpress.office.core.nuspec",
+        "lib/net452/DevExpress.Office.v23.2.Core.dll",
+        "lib/net452/DevExpress.Office.v23.2.Core.xml",
+        "lib/net6.0/DevExpress.Office.v23.2.Core.dll",
+        "lib/net6.0/DevExpress.Office.v23.2.Core.xml"
+      ]
+    },
+    "DevExpress.Pdf.Core/23.2.3": {
+      "sha512": "kSh+j1fVTSmVW0nq+TQAcp9BQsYZlyl3dNj0lDAOCJA8P7rqsPzaqhbew427+PzSbzPxchd70s6s2KSpZr8hXg==",
+      "type": "package",
+      "path": "devexpress.pdf.core/23.2.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.pdf.core.23.2.3.nupkg.sha512",
+        "devexpress.pdf.core.nuspec",
+        "lib/net452/DevExpress.Pdf.v23.2.Core.dll",
+        "lib/net452/DevExpress.Pdf.v23.2.Core.xml",
+        "lib/net6.0/DevExpress.Pdf.v23.2.Core.dll",
+        "lib/net6.0/DevExpress.Pdf.v23.2.Core.xml"
+      ]
+    },
+    "DevExpress.Pdf.Drawing/23.2.3": {
+      "sha512": "zhHnajwennX6BeiZ+ASQ2JZavtYCtfcYPnsINwrZb9YbBVUhEvEQayTVtiUcts7f7P5Tl8vIlk1pAk1NpBf5Xw==",
+      "type": "package",
+      "path": "devexpress.pdf.drawing/23.2.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.pdf.drawing.23.2.3.nupkg.sha512",
+        "devexpress.pdf.drawing.nuspec",
+        "lib/net452/DevExpress.Pdf.v23.2.Drawing.dll",
+        "lib/net452/DevExpress.Pdf.v23.2.Drawing.xml",
+        "lib/net6.0/DevExpress.Pdf.v23.2.Drawing.dll",
+        "lib/net6.0/DevExpress.Pdf.v23.2.Drawing.xml"
+      ]
+    },
+    "DevExpress.PivotGrid.Core/23.2.3": {
+      "sha512": "KM8IAhG8T+S7j2skqcytHf7UfLJhM7PQ7dxmue8DP+vwZKSiCV/ORJdD2TPF51I41Pc1Wfoo/w3Q7tPVNkUioA==",
+      "type": "package",
+      "path": "devexpress.pivotgrid.core/23.2.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.pivotgrid.core.23.2.3.nupkg.sha512",
+        "devexpress.pivotgrid.core.nuspec",
+        "lib/net452/DevExpress.PivotGrid.v23.2.Core.dll",
+        "lib/net452/DevExpress.PivotGrid.v23.2.Core.xml",
+        "lib/net6.0/DevExpress.PivotGrid.v23.2.Core.dll",
+        "lib/net6.0/DevExpress.PivotGrid.v23.2.Core.xml"
+      ]
+    },
+    "DevExpress.Printing.Core/23.2.3": {
+      "sha512": "aO1NQn+3MrfCMQDKtipv75KSaUfLmKGf8VPSmSUYvazlw2NdgKNule+fLNBd3PB5Kk4SmXkr5R0LCMi8YinWyg==",
+      "type": "package",
+      "path": "devexpress.printing.core/23.2.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.printing.core.23.2.3.nupkg.sha512",
+        "devexpress.printing.core.nuspec",
+        "lib/net452/DevExpress.Printing.v23.2.Core.dll",
+        "lib/net452/DevExpress.Printing.v23.2.Core.xml",
+        "lib/net6.0/DevExpress.Printing.v23.2.Core.dll",
+        "lib/net6.0/DevExpress.Printing.v23.2.Core.xml"
+      ]
+    },
+    "DevExpress.RichEdit.Core/23.2.3": {
+      "sha512": "a0WugEBAxljE7WY54qzB2GImTagHYtDB4OR476mjqwGrBJ0fkLbSrQJIquaWKH6HajYDvoa8MCsvm/HWYZFBvA==",
+      "type": "package",
+      "path": "devexpress.richedit.core/23.2.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.richedit.core.23.2.3.nupkg.sha512",
+        "devexpress.richedit.core.nuspec",
+        "lib/net452/DevExpress.RichEdit.v23.2.Core.dll",
+        "lib/net452/DevExpress.RichEdit.v23.2.Core.xml",
+        "lib/net6.0/DevExpress.RichEdit.v23.2.Core.dll",
+        "lib/net6.0/DevExpress.RichEdit.v23.2.Core.xml"
+      ]
+    },
+    "DevExpress.RichEdit.Export/23.2.3": {
+      "sha512": "tZ9E770zF1Eickrrr4NADS2Wm6RKbCsEqj/xoGXK/xuzqUV6DgNmcz+Ikhkno32wQ53RC0J7l8shauS6nfPzsA==",
+      "type": "package",
+      "path": "devexpress.richedit.export/23.2.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.richedit.export.23.2.3.nupkg.sha512",
+        "devexpress.richedit.export.nuspec",
+        "lib/net452/DevExpress.RichEdit.v23.2.Export.dll",
+        "lib/net6.0/DevExpress.RichEdit.v23.2.Export.dll"
+      ]
+    },
+    "DevExpress.Sparkline.Core/23.2.3": {
+      "sha512": "689fAntexSsiTMCyO+0AdSZyOtcCucp1Fg53P1RixmAoLlyh01q1LaN8Plv64UltsHYFmW3zDjPsuhTFqdD9LQ==",
+      "type": "package",
+      "path": "devexpress.sparkline.core/23.2.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.sparkline.core.23.2.3.nupkg.sha512",
+        "devexpress.sparkline.core.nuspec",
+        "lib/net452/DevExpress.Sparkline.v23.2.Core.dll",
+        "lib/net452/DevExpress.Sparkline.v23.2.Core.xml",
+        "lib/net6.0/DevExpress.Sparkline.v23.2.Core.dll",
+        "lib/net6.0/DevExpress.Sparkline.v23.2.Core.xml"
+      ]
+    },
+    "DevExpress.Utils/23.2.3": {
+      "sha512": "SX0DPEop15+QbKQG7mAug4a9l8UtiMzAoso1vud9dqHF+O9Sm/X4N7+59z+FYwwyUquazfLe1w+xI9Rmt9L8dA==",
+      "type": "package",
+      "path": "devexpress.utils/23.2.3",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.utils.23.2.3.nupkg.sha512",
+        "devexpress.utils.nuspec",
+        "lib/net452/DevExpress.Utils.v23.2.dll",
+        "lib/net452/DevExpress.Utils.v23.2.xml",
+        "lib/net6.0-windows/DevExpress.Utils.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.Utils.v23.2.xml",
+        "tools/VisualStudioToolsManifest.xml"
+      ]
+    },
+    "DevExpress.Win/23.2.3": {
+      "sha512": "RHef21RfNC/MoFZOjQcBaax+Ehfky48CyIuI2mNwTD+JG4zKwG1DMEq+PVIX1wFGgK0ENi85ObKkyW/Ao/2y/A==",
+      "type": "package",
+      "path": "devexpress.win/23.2.3",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.win.23.2.3.nupkg.sha512",
+        "devexpress.win.nuspec",
+        "lib/net452/Design/WinForms/Server/DevExpress.XtraNavBar.v23.2.Design.dll",
+        "lib/net452/Design/WinForms/Server/DevExpress.XtraWizard.v23.2.Design.dll",
+        "lib/net452/DevExpress.XtraNavBar.v23.2.dll",
+        "lib/net452/DevExpress.XtraNavBar.v23.2.xml",
+        "lib/net452/DevExpress.XtraWizard.v23.2.dll",
+        "lib/net452/DevExpress.XtraWizard.v23.2.xml",
+        "lib/net6.0-windows/Design/WinForms/Server/DevExpress.XtraNavBar.v23.2.Design.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/DevExpress.XtraWizard.v23.2.Design.dll",
+        "lib/net6.0-windows/DevExpress.XtraNavBar.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.XtraNavBar.v23.2.xml",
+        "lib/net6.0-windows/DevExpress.XtraWizard.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.XtraWizard.v23.2.xml",
+        "tools/VisualStudioToolsManifest.xml"
+      ]
+    },
+    "DevExpress.Win.Grid/23.2.3": {
+      "sha512": "hdFFjT4htFz0Hz9vYuf1G1Ji+Mn4iHMVrfFDqm3ntZkKNkKou5WD+S8f9TPaJibZjnfSe1Dq8AKzSgQwxc2UIA==",
+      "type": "package",
+      "path": "devexpress.win.grid/23.2.3",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.win.grid.23.2.3.nupkg.sha512",
+        "devexpress.win.grid.nuspec",
+        "lib/net452/Design/WinForms/Server/DevExpress.XtraGrid.v23.2.Design.dll",
+        "lib/net452/DevExpress.XtraGrid.v23.2.dll",
+        "lib/net452/DevExpress.XtraGrid.v23.2.xml",
+        "lib/net6.0-windows/Design/WinForms/Server/DevExpress.XtraGrid.v23.2.Design.dll",
+        "lib/net6.0-windows/DevExpress.XtraGrid.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.XtraGrid.v23.2.xml",
+        "tools/VisualStudioToolsManifest.xml"
+      ]
+    },
+    "DevExpress.Win.Navigation/23.2.3": {
+      "sha512": "CfjTwQ8Rc2qPnm85l0rBhYXBJZI6PsbfA3hhac5k40k2YcRqF2nuHkN8qs9PNTWftGsfOvAtlAk9NLn0vNVjKw==",
+      "type": "package",
+      "path": "devexpress.win.navigation/23.2.3",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.win.navigation.23.2.3.nupkg.sha512",
+        "devexpress.win.navigation.nuspec",
+        "lib/net452/Design/WinForms/Server/DevExpress.XtraBars.v23.2.Design.dll",
+        "lib/net452/Design/WinForms/Server/DevExpress.XtraEditors.v23.2.Design.dll",
+        "lib/net452/Design/WinForms/Server/DevExpress.XtraLayout.v23.2.Design.dll",
+        "lib/net452/DevExpress.XtraBars.v23.2.dll",
+        "lib/net452/DevExpress.XtraBars.v23.2.xml",
+        "lib/net452/DevExpress.XtraEditors.v23.2.dll",
+        "lib/net452/DevExpress.XtraEditors.v23.2.xml",
+        "lib/net452/DevExpress.XtraLayout.v23.2.dll",
+        "lib/net452/DevExpress.XtraLayout.v23.2.xml",
+        "lib/net6.0-windows/Design/WinForms/DevExpress.Design.Protocol.RemoteClient.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/DevExpress.Design.RemoteClient.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/DevExpress.Design.Protocol.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/DevExpress.Design.Surface.Core.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/DevExpress.Design.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/DevExpress.XtraBars.v23.2.Design.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/DevExpress.XtraEditors.v23.2.Design.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/DevExpress.XtraLayout.v23.2.Design.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.CodeParser.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.Dialogs.v23.2.Core.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.Images.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.Mvvm.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.Office.v23.2.Core.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.PivotGrid.v23.2.Core.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.RichEdit.v23.2.Core.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.XtraDialogs.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.XtraGrid.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.XtraNavBar.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.XtraPrinting.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.XtraTreeList.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.XtraVerticalGrid.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.XtraBars.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.XtraBars.v23.2.xml",
+        "lib/net6.0-windows/DevExpress.XtraEditors.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.XtraEditors.v23.2.xml",
+        "lib/net6.0-windows/DevExpress.XtraLayout.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.XtraLayout.v23.2.xml",
+        "tools/VisualStudioToolsManifest.xml"
+      ]
+    },
+    "DevExpress.Win.PivotGrid/23.2.3": {
+      "sha512": "0eCm9GCo/SvDRNtjJoGF4WZIhER4oLwcAtcYmp8SphY6C1FlKGr2UNQDQvYZyBXeHBlWFE9wnXFmAhGvNc1PYw==",
+      "type": "package",
+      "path": "devexpress.win.pivotgrid/23.2.3",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.win.pivotgrid.23.2.3.nupkg.sha512",
+        "devexpress.win.pivotgrid.nuspec",
+        "lib/net452/Design/WinForms/Server/DevExpress.XtraPivotGrid.v23.2.Design.dll",
+        "lib/net452/DevExpress.XtraPivotGrid.v23.2.dll",
+        "lib/net452/DevExpress.XtraPivotGrid.v23.2.xml",
+        "lib/net6.0-windows/Design/WinForms/Server/DevExpress.XtraPivotGrid.v23.2.Design.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.DataAccess.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.DataVisualization.v23.2.Core.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.Utils.v23.2.UI.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.Xpo.v23.2.dll",
+        "lib/net6.0-windows/Design/WinForms/Server/lib/DevExpress.XtraRichEdit.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.XtraPivotGrid.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.XtraPivotGrid.v23.2.xml",
+        "tools/VisualStudioToolsManifest.xml"
+      ]
+    },
+    "DevExpress.Win.Printing/23.2.3": {
+      "sha512": "rwmZIWddcq1vAg7ujpyG/7UtdmsadrorV1va2Nud+HZZ9N28i0Tk08W2/von1E8y5JjdpK5DMQGIdYH2gywN/Q==",
+      "type": "package",
+      "path": "devexpress.win.printing/23.2.3",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.win.printing.23.2.3.nupkg.sha512",
+        "devexpress.win.printing.nuspec",
+        "lib/net452/Design/WinForms/Server/DevExpress.XtraPrinting.v23.2.Design.dll",
+        "lib/net452/DevExpress.XtraPrinting.v23.2.dll",
+        "lib/net452/DevExpress.XtraPrinting.v23.2.xml",
+        "lib/net6.0-windows/DevExpress.XtraPrinting.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.XtraPrinting.v23.2.xml",
+        "tools/VisualStudioToolsManifest.xml"
+      ]
+    },
+    "DevExpress.Win.TreeList/23.2.3": {
+      "sha512": "BtCVkbnvHm9JkGmfdImikULPyEjhivlkX0q4qt4HCxp90F4hCSREhbmaaFTfIUITUoM1/ZkA7Xk50ko38stBUA==",
+      "type": "package",
+      "path": "devexpress.win.treelist/23.2.3",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.win.treelist.23.2.3.nupkg.sha512",
+        "devexpress.win.treelist.nuspec",
+        "lib/net452/Design/WinForms/Server/DevExpress.XtraTreeList.v23.2.Design.dll",
+        "lib/net452/DevExpress.XtraTreeList.v23.2.dll",
+        "lib/net452/DevExpress.XtraTreeList.v23.2.xml",
+        "lib/net6.0-windows/Design/WinForms/Server/DevExpress.XtraTreeList.v23.2.Design.dll",
+        "lib/net6.0-windows/DevExpress.XtraTreeList.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.XtraTreeList.v23.2.xml",
+        "tools/VisualStudioToolsManifest.xml"
+      ]
+    },
+    "DevExpress.Win.VerticalGrid/23.2.3": {
+      "sha512": "pQSF0UCfWltNJ7adS5taAoA4y0U+n2kMg2dksqWN9sVE8yHHJgYeu6Hj/Stn/1nyG+CpY15TsYJbnp+ZAS6tBg==",
+      "type": "package",
+      "path": "devexpress.win.verticalgrid/23.2.3",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "devexpress.win.verticalgrid.23.2.3.nupkg.sha512",
+        "devexpress.win.verticalgrid.nuspec",
+        "lib/net452/Design/WinForms/Server/DevExpress.XtraVerticalGrid.v23.2.Design.dll",
+        "lib/net452/DevExpress.XtraVerticalGrid.v23.2.dll",
+        "lib/net452/DevExpress.XtraVerticalGrid.v23.2.xml",
+        "lib/net6.0-windows/Design/WinForms/Server/DevExpress.XtraVerticalGrid.v23.2.Design.dll",
+        "lib/net6.0-windows/DevExpress.XtraVerticalGrid.v23.2.dll",
+        "lib/net6.0-windows/DevExpress.XtraVerticalGrid.v23.2.xml",
+        "tools/VisualStudioToolsManifest.xml"
+      ]
+    },
+    "Revit_All_Main_Versions_API_x64/2024.2.0": {
+      "sha512": "S+JdrBK3yF+lLFjemNOSDTsEwNey8bddF2eOjqgFmtgXQCUy/BI+iudaE7xElK95uKWJKWJWAb8yW877EL3h+Q==",
+      "type": "package",
+      "path": "revit_all_main_versions_api_x64/2024.2.0",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "License.txt",
+        "ReadMe.txt",
+        "Revit.png",
+        "lib/net48/AdWindows.dll",
+        "lib/net48/RevitAPI.dll",
+        "lib/net48/RevitAPI.xml",
+        "lib/net48/RevitAPIUI.dll",
+        "lib/net48/RevitAPIUI.xml",
+        "lib/net48/UIFramework.dll",
+        "revit_all_main_versions_api_x64.2024.2.0.nupkg.sha512",
+        "revit_all_main_versions_api_x64.nuspec",
+        "tools/install.ps1"
+      ]
+    },
+    "AGSUtily.Revit/1.0.0": {
+      "type": "project",
+      "path": "../AGSUtily.Revit/AGSUtily.Revit.csproj",
+      "msbuildProject": "../AGSUtily.Revit/AGSUtily.Revit.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    ".NETFramework,Version=v4.8": [
+      "AGSUtily.Revit >= 1.0.0",
+      "DevExpress.Win >= 23.2.3",
+      "Revit_All_Main_Versions_API_x64 >= 2024.2.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Muhamed Hassan\\.nuget\\packages\\": {},
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "D:\\C-sharp Projects\\UIFramwWorks\\Winforms.Walls\\Winforms.Walls.csproj",
+      "projectName": "Winforms.Walls",
+      "projectPath": "D:\\C-sharp Projects\\UIFramwWorks\\Winforms.Walls\\Winforms.Walls.csproj",
+      "packagesPath": "C:\\Users\\Muhamed Hassan\\.nuget\\packages\\",
+      "outputPath": "D:\\C-sharp Projects\\UIFramwWorks\\Winforms.Walls\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\Muhamed Hassan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 23.2.config"
+      ],
+      "originalTargetFrameworks": [
+        "net48"
+      ],
+      "sources": {
+        "C:\\Program Files\\DevExpress 23.2\\Components\\System\\Components\\Packages": {},
+        "D:\\Offline.NugetPackages": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48",
+          "projectReferences": {
+            "D:\\C-sharp Projects\\UIFramwWorks\\AGSUtily.Revit\\AGSUtily.Revit.csproj": {
+              "projectPath": "D:\\C-sharp Projects\\UIFramwWorks\\AGSUtily.Revit\\AGSUtily.Revit.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net48": {
+        "targetAlias": "net48",
+        "dependencies": {
+          "DevExpress.Win": {
+            "target": "Package",
+            "version": "[23.2.3, )"
+          },
+          "Revit_All_Main_Versions_API_x64": {
+            "target": "Package",
+            "version": "[2024.2.0, )"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307\\RuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

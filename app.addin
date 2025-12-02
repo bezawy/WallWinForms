@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<RevitAddIns SDK="2.0">
+	<AddIn Type="Command">
+		<Name>Wall.Winforms.Command</Name>
+		<Assembly>Wall.Winforms/Wall.Winforms.dll</Assembly>
+		<AddInId>
+			4D9D3A8C-370E-4536-B10F-6DF07DD2DCAE
+
+		</AddInId>
+		<FullClassName>Wall.Winforms.Command</FullClassName>
+		<VendorId>AGECS</VendorId>
+		<Text>Wall.Winforms.Command</Text>
+		<VendorDescription>AGS</VendorDescription>
+	</AddIn>
+
+
+</RevitAddIns>
+

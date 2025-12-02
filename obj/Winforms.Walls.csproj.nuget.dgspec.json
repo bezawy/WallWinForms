@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\C-sharp Projects\\UIFramwWorks\\Winforms.Walls\\Winforms.Walls.csproj": {}
+  },
+  "projects": {
+    "D:\\C-sharp Projects\\UIFramwWorks\\AGSUtily.Revit\\AGSUtily.Revit.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\C-sharp Projects\\UIFramwWorks\\AGSUtily.Revit\\AGSUtily.Revit.csproj",
+        "projectName": "AGSUtily.Revit",
+        "projectPath": "D:\\C-sharp Projects\\UIFramwWorks\\AGSUtily.Revit\\AGSUtily.Revit.csproj",
+        "packagesPath": "C:\\Users\\Muhamed Hassan\\.nuget\\packages\\",
+        "outputPath": "D:\\C-sharp Projects\\UIFramwWorks\\AGSUtily.Revit\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Muhamed Hassan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 23.2.config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "C:\\Program Files\\DevExpress 23.2\\Components\\System\\Components\\Packages": {},
+          "D:\\Offline.NugetPackages": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "targetAlias": "net48",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48",
+          "dependencies": {
+            "Revit_All_Main_Versions_API_x64": {
+              "target": "Package",
+              "version": "[2024.2.0, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\C-sharp Projects\\UIFramwWorks\\Winforms.Walls\\Winforms.Walls.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\C-sharp Projects\\UIFramwWorks\\Winforms.Walls\\Winforms.Walls.csproj",
+        "projectName": "Winforms.Walls",
+        "projectPath": "D:\\C-sharp Projects\\UIFramwWorks\\Winforms.Walls\\Winforms.Walls.csproj",
+        "packagesPath": "C:\\Users\\Muhamed Hassan\\.nuget\\packages\\",
+        "outputPath": "D:\\C-sharp Projects\\UIFramwWorks\\Winforms.Walls\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Muhamed Hassan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 23.2.config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "C:\\Program Files\\DevExpress 23.2\\Components\\System\\Components\\Packages": {},
+          "D:\\Offline.NugetPackages": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "targetAlias": "net48",
+            "projectReferences": {
+              "D:\\C-sharp Projects\\UIFramwWorks\\AGSUtily.Revit\\AGSUtily.Revit.csproj": {
+                "projectPath": "D:\\C-sharp Projects\\UIFramwWorks\\AGSUtily.Revit\\AGSUtily.Revit.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48",
+          "dependencies": {
+            "DevExpress.Win": {
+              "target": "Package",
+              "version": "[23.2.3, )"
+            },
+            "Revit_All_Main_Versions_API_x64": {
+              "target": "Package",
+              "version": "[2024.2.0, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

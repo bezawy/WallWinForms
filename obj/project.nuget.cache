@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "dgSpecHash": "Dx5vUuZUJnw=",
+  "success": true,
+  "projectFilePath": "D:\\C-sharp Projects\\UIFramwWorks\\Winforms.Walls\\Winforms.Walls.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Muhamed Hassan\\.nuget\\packages\\devexpress.data\\23.2.3\\devexpress.data.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.data.desktop\\23.2.3\\devexpress.data.desktop.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.drawing\\23.2.3\\devexpress.drawing.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.office.core\\23.2.3\\devexpress.office.core.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.pdf.core\\23.2.3\\devexpress.pdf.core.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.pdf.drawing\\23.2.3\\devexpress.pdf.drawing.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.pivotgrid.core\\23.2.3\\devexpress.pivotgrid.core.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.printing.core\\23.2.3\\devexpress.printing.core.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.richedit.core\\23.2.3\\devexpress.richedit.core.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.richedit.export\\23.2.3\\devexpress.richedit.export.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.sparkline.core\\23.2.3\\devexpress.sparkline.core.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.utils\\23.2.3\\devexpress.utils.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.win\\23.2.3\\devexpress.win.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.win.grid\\23.2.3\\devexpress.win.grid.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.win.navigation\\23.2.3\\devexpress.win.navigation.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.win.pivotgrid\\23.2.3\\devexpress.win.pivotgrid.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.win.printing\\23.2.3\\devexpress.win.printing.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.win.treelist\\23.2.3\\devexpress.win.treelist.23.2.3.nupkg.sha512",
+    "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages\\devexpress.win.verticalgrid\\23.2.3\\devexpress.win.verticalgrid.23.2.3.nupkg.sha512",
+    "C:\\Users\\Muhamed Hassan\\.nuget\\packages\\revit_all_main_versions_api_x64\\2024.2.0\\revit_all_main_versions_api_x64.2024.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}
